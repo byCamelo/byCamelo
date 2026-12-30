@@ -1,22 +1,88 @@
-<!-- Banner Animado Vaporwave -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0933,50:b967ff,100:01cdfe&height=180&section=header&text=ＧｕｉｉＢＣ&fontSize=55&fontColor=fffb96&animation=fadeIn&fontAlignY=38&desc=システム開発者%20//%20ANÁLISE%20E%20DESENVOLVIMENTO%20DE%20SISTEMAS&descAlignY=62&descSize=16&descColor=ff71ce" alt="Vaporwave Header" />
-</p>
+&#x20;\<div align="center">
 
-<!-- Subtítulo Animado -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=01CDFE&center=true&vCenter=true&width=520&lines=ESTUDANTE+DE+ADS;L%C3%93GICA%2C+WEB+%26+BANCO+DE+DADOS;LINUX%2C+REDES+%26+BACK-END;system.init(%22v2.0%22)%3B" alt="Typing SVG" />
-</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,40:6B2D8B,70\:BC4B9B,100:00F5D4&height=190&section=header&text=GUII%20CHAGAS&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20IN%20PROGRESS&descSize=13&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D0221,40:6B2D8B,70\:BC4B9B,100:00F5D4\&height=190\&section=header\&text=GUII%20CHAGAS\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=DEVELOPER%20IN%20PROGRESS\&descSize=13\&descAlignY=60\&animation=fadeIn)" width="100%" />
 
-<br/>
+### `> Estudante de Análise e Desenvolvimento de Sistemas_`
 
-<!-- Divisor Aesthetic -->
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%9C%A7-%EF%BC%B3%EF%BC%AF%EF%BC%A2%EF%BC%B2%EF%BC%A5%20%EF%BC%AD%EF%BC%A9%EF%BC%AD-1a0933?style=for-the-badge&labelColor=ff71ce" />
-</p>
+*Explorando código, tecnologia e tudo que existe entre eles.*
 
-```text
-> whoami
-  ├── Curso     : Análise e Desenvolvimento de Sistemas
-  ├── Foco      : Lógica de programação, Desenvolvimento Web e Banco de Dados
-  └── Estudando : Linux, Redes e Arquitetura Back-end
+\<br/>
+
+
+\
+
+
+\</div>
+
+---
+
+## `01. / ABOUT_ME`
+
+```yaml
+name: Guilherme Chagas
+role: ADS Student
+location: Brazil
+
+interests:
+  - Software Development
+  - Web Development
+  - Database Systems
+  - Linux & Networking
+
+currently_learning:
+  - Programming Logic
+  - Backend Development
+  - Linux Environment
+```
+
+Aspirante a desenvolvedor, interessado em entender como as coisas funcionam por trás das interfaces. Atualmente construindo minha base em programação, explorando diferentes tecnologias e desenvolvendo projetos próprios.
+
+---
+
+## `02. / TECH_STACK`
+
+**LANGUAGES**
+
+\<p>
+\<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=111111](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=111111)"/>
+\<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=111111)"/>
+\</p>
+
+**WEB DEVELOPMENT**
+
+\<p>
+\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
+\</p>
+
+**DATABASE & ENVIRONMENT**
+
+\<p> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=111111)"/> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/> \</p>
+
+---
+
+## `03. / CURRENTLY_EXPLORING`
+
+```console
+$ ./learning_path.sh
+
+[+] Improving programming fundamentals
+[+] Exploring backend development
+[+] Studying databases and data modeling
+[+] Learning Linux and networking
+[ ] Building something interesting...
+```
+
+---
+
+\<div align="center">
+
+### `END OF TRANSMISSION`
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,40\:BC4B9B,100:0D0221&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00F5D4,40\:BC4B9B,100:0D0221\&height=100\&section=footer)" width="100%"/>
+
+\<sub>✦ MADE WITH CURIOSITY & A LITTLE BIT OF CODE ✦\</sub>
+
+\</div>
