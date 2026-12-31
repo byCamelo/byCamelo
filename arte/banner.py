@@ -1,11 +1,20 @@
-"""Banner pixel art do README. Uso: python3 banner.py  (precisa só do Pillow)"""
-import math, os, random
-from PIL import Image
+"""Banner pixel art do README.
 
-W, H, ESCALA, FRAMES, MS = 256, 104, 5, 48, 100
+Uso:     python3 banner.py
+Precisa: Pillow (python3 -m pip install pillow)
+Gera:    banner.gif (animado) e banner.png (parado), na mesma pasta deste arquivo.
+"""
+import math, os, random, sys
+try:
+    from PIL import Image
+except ImportError:
+    sys.exit('Falta o Pillow. Instale com: python3 -m pip install pillow')
+
+W, H = 256, 73             # tamanho em pixels da arte
+ESCALA = 5                 # cada pixel vira 5x5 na imagem final
+FRAMES, MS = 48, 100       # quadros por ciclo e duração de cada um
 AQUI = os.path.dirname(os.path.abspath(__file__))
-HORIZ = 63      # linha do mar
-CALCADA = 73    # onde começa o calçadão
+HORIZ = 63                 # linha do horizonte; o mar vai daqui até a base
 
 def c(h): return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
 NOITE, UVA, ROXO, ROSA = c('0D0221'), c('2A0A4F'), c('6B2D8B'), c('BC4B9B')
@@ -105,7 +114,7 @@ random.seed(1984)
 ESTRELAS = [(random.randrange(W), random.randrange(34), random.randrange(FRAMES), random.random()) for _ in range(60)]
 
 def morros(x):
-    def m(cx, larg, alt, pot): 
+    def m(cx, larg, alt, pot):
         d = abs(x - cx) / larg
         return alt * (1 - d ** pot) if d < 1 else 0
     tras = max(m(8, 60, 15, 1.6), m(92, 46, 6, 1.7), m(134, 40, 8, 1.7), m(180, 44, 10, 1.6), m(250, 52, 17, 1.7))
@@ -163,7 +172,7 @@ def quadro(f):
         for k in range(frente):
             luz = k >= prox - 1 or k == frente - 1
             p(x, HORIZ - 1 - k, QUENTE if luz else UVA)
-    for y in range(HORIZ, CALCADA):             # mar
+    for y in range(HORIZ, H):                   # mar
         for x in range(W):
             cor = degrade([ROXO, MAR, MAR], (y - HORIZ) / 9, x, y)
             onda = math.sin(x * (.17 + y * 37 % 11 * .012) + y * y * 1.7 + 2 * math.pi * f / FRAMES * (1 if y % 2 else -1))
@@ -171,17 +180,6 @@ def quadro(f):
             if dist < 1 and onda > dist * 1.6 - .8: cor = PESSEGO if y % 2 else QUENTE
             elif onda > .93: cor = TURQ
             p(x, y, cor)
-    for x in range(W): p(x, CALCADA, TURQ); p(x, CALCADA + 1, NOITE)
-    for y in range(CALCADA + 2, H):             # calçadão
-        dy = y - HORIZ + 2
-        v = 105 / dy + 4 * f / FRAMES            # 2 pares de ondas por ciclo
-        for x in range(W):
-            u = 2 * math.pi * (x - W / 2 + .5) * .85 / dy
-            t, a0, a1 = v % 2, .3 * math.sin(u), 1 + .3 * math.sin(u + 1)
-            claro = any(a0 < t + k < a1 for k in (-2, 0, 2))
-            longe = 1 - (y - CALCADA) / (H - CALCADA)
-            p(x, y, degrade([CREME, LILAS, LILAS, ROSA], longe, x, y) if claro
-                 else degrade([NOITE, UVA, UVA], longe, x, y))
     coqueiro(p, (3, 97), (12, 45), f, 0, 1)
     coqueiro(p, (248, 100), (238, 29), f, .3, 1.05)
     desenha_nome(p, f)
@@ -196,5 +194,10 @@ def salvar(quadros, nome, parado):
     grandes = [grande(q.quantize(palette=paleta, dither=0)) for q in quadros]
     grandes[0].save(f'{AQUI}/{nome}.gif', save_all=True, append_images=grandes[1:], duration=MS, loop=0, optimize=False)
     grande(quadros[parado]).save(f'{AQUI}/{nome}.png', optimize=True)
+    for ext in ('gif', 'png'):
+        arq = f'{AQUI}/{nome}.{ext}'
+        print(f'Pronto: {arq} ({os.path.getsize(arq) // 1024} KB)')
 
-if __name__ == '__main__': salvar([quadro(f) for f in range(FRAMES)], 'banner', 36)
+if __name__ == '__main__':
+    print('Desenhando o banner, leva alguns segundos...')
+    salvar([quadro(f) for f in range(FRAMES)], 'banner', 36)
