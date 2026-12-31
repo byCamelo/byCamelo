@@ -8,23 +8,18 @@ Olá, sou o GUilherme. Estudante de Análise e Desenvolvimento de Sistemas de Cu
 
 Tenho interesse em desenvolvimento de software, segurança de informação e engenharia de prompt. Gosto de transformar ideias em projetos, experimentar tecnologias e entender como as aplicações funcionam por trás.
 
-Já desenvolvi projetos academicos e profissionais utilizando HTML, CSS e JavaScript, trabalhando com manipulação do DOM, eventos, formulários, componentes interativos e layouts responsivos. Também tenho experiência com Git, GitHub.
+Já desenvolvi projetos acadêmicos e profissionais utilizando HTML, CSS e JavaScript, trabalhando com manipulação do DOM, eventos, formulários, componentes interativos e layouts responsivos. Também tenho experiência com Git, GitHub.
 
 Atualmente, estou ampliando meus conhecimentos em desenvolvimento Backend, bancos de dados, Linux, arquitetura de software e segurança da informação que são minhas áreas de maior interesse.
 
 ## O que estou estudando
 
-Lógica de programação e algoritmos
-
-Desenvolvimento Backend
-
-Desenvolvimento Web
-
-Banco de dados e modelagem
-
-Linux e redes de computadores
-
-Arquitetura e estrutura de software
+-Lógica de programação e algoritmos
+-Desenvolvimento Backend
+-Desenvolvimento Web
+-Banco de dados e modelagem
+-Linux e redes de computadores
+-Arquitetura e estrutura de software
 
 ## Tecnologias
 
