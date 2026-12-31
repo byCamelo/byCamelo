@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,40:6B2D8B,70:BC4B9B,100:00F5D4&height=190&section=header&text=Guii%20Chagas&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Estudante%20de%20ADS&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Guii Chagas, estudante de ADS" />
+  <img src="arte/banner.gif" width="100%" alt="Guilherme Chagas em letras cromadas, com pôr do sol, mar e calçadão em pixel art" />
 </div>
 
 ## Sobre mim
@@ -17,16 +17,17 @@ Ainda estou construindo minha base em programação. Gosto de entender o que aco
 
 ## Tecnologias
 
-<p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=111111" alt="C" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<p align="center">
+  <img src="arte/icones/c.png" width="88" alt="C" title="C" />
+  <img src="arte/icones/csharp.png" width="88" alt="C#" title="C#" />
+  <img src="arte/icones/python.png" width="88" alt="Python" title="Python" />
+  <img src="arte/icones/javascript.png" width="88" alt="JavaScript" title="JavaScript" />
+  <br />
+  <img src="arte/icones/html5.png" width="88" alt="HTML5" title="HTML5" />
+  <img src="arte/icones/css3.png" width="88" alt="CSS3" title="CSS3" />
+  <img src="arte/icones/mysql.png" width="88" alt="MySQL" title="MySQL" />
+  <img src="arte/icones/linux.png" width="88" alt="Linux" title="Linux" />
+  <img src="arte/icones/git.png" width="88" alt="Git" title="Git" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,40:BC4B9B,100:0D0221&height=100&section=footer" width="100%" alt="" />
+<img src="arte/rodape.gif" width="100%" alt="Praia à noite em pixel art com a frase なるようになるさ em neon: o que tiver que ser, será" />
