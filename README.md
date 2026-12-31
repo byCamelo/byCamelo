@@ -4,7 +4,7 @@
 
 ## Sobre mim
 
-Olá, sou o GUilherme. Estudante de Análise e Desenvolvimento de Sistemas de Curitiba, Paraná.
+Olá, sou o Guilherme. Estudante de Análise e Desenvolvimento de Sistemas de Curitiba, Paraná.
 
 Tenho interesse em desenvolvimento de software, segurança de informação e engenharia de prompt. Gosto de transformar ideias em projetos, experimentar tecnologias e entender como as aplicações funcionam por trás.
 
