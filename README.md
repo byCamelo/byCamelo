@@ -14,12 +14,12 @@ Atualmente, estou ampliando meus conhecimentos em desenvolvimento Backend, banco
 
 ## O que estou estudando
 
--Lógica de programação e algoritmos
--Desenvolvimento Backend
--Desenvolvimento Web
--Banco de dados e modelagem
--Linux e redes de computadores
--Arquitetura e estrutura de software
+-Lógica de programação e algoritmos<br>
+-Desenvolvimento Backend<br>
+-Desenvolvimento Web<br>
+-Banco de dados e modelagem<br>
+-Linux e redes de computadores<br>
+-Arquitetura e estrutura de software<br>
 
 ## Tecnologias
 
