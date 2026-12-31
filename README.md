@@ -1,6 +1,6 @@
 &#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,40:6B2D8B,70\:BC4B9B,100:00F5D4&height=190&section=header&text=GUII%20CHAGAS&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20IN%20PROGRESS&descSize=13&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D0221,40:6B2D8B,70\:BC4B9B,100:00F5D4\&height=190\&section=header\&text=GUII%20CHAGAS\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=DEVELOPER%20IN%20PROGRESS\&descSize=13\&descAlignY=60\&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,40:6B2D8B,70\:BC4B9B,100:00F5D4&height=190&section=header&text=GUII%20CHAGAS&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20IN%20PROGRESS&descSize=13&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D0221,40:6B2D8B,70\:BC4B9B,100:00F5D4\&height=190\&section=header\&text=GUII%20CHAGAS\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=DEVELOPER%20IN%20PROGRESS\&descSize=13\&descAlignY=60\&animation=fadeIn)" width="100%" />
 
 ### `> Estudante de Análise e Desenvolvimento de Sistemas_`
 
